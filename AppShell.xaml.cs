@@ -1,0 +1,10 @@
+﻿namespace Hello_
+{
+    public partial class AppShell : Shell
+    {
+        public AppShell()
+        {
+            InitializeComponent();
+        }
+    }
+}
